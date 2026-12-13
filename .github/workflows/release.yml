@@ -1,0 +1,34 @@
+name: Publish APK
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Fetch signed APK
+        run: |
+          mkdir -p dist
+          curl -fsSL --retry 3 --retry-delay 5 \
+            -o "dist/i-doudizhu-v1.0.5.apk" \
+            "https://aka.doubaocdn.com/s/zLHV6KX14x"
+          ls -l dist
+          sha256sum dist/*.apk
+
+      - name: Publish release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if gh release view v1.0.5 --repo "$GITHUB_REPOSITORY" >/dev/null 2>&1; then
+            gh release upload v1.0.5 "dist/i-doudizhu-v1.0.5.apk" --repo "$GITHUB_REPOSITORY" --clobber
+          else
+            gh release create v1.0.5 "dist/i-doudizhu-v1.0.5.apk" --repo "$GITHUB_REPOSITORY" --title "i斗地主 v1.0.5" --notes-file RELEASE_NOTES.md
+          fi
