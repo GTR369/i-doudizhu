@@ -5,13 +5,13 @@
 
 **十级 AI 对手**从街口新手一路到传说牌圣，越往上越会记牌、留炸、压你最后一手；另有**快速对战 / 生涯模式 / 奖杯模式**三种玩法。
 
-![图标](https://aka.doubaocdn.com/s/1KhiUAeHp4)
+![图标](https://aka.doubaocdn.com/s/HecEbb6HO7)
 
 ## 下载
 
 | 版本 | 安装包 | 大小 | 要求 |
 | --- | --- | --- | --- |
-| v1.0.6 | [**i-doudizhu-v1.0.6.apk**](https://github.com/GTR369/i-doudizhu/releases/download/v1.0.6/i-doudizhu-v1.0.6.apk) | 约 3.4 MB | Android 7.0+ |
+| v1.0.7 | [**i-doudizhu-v1.0.7.apk**](https://github.com/GTR369/i-doudizhu/releases/download/v1.0.7/i-doudizhu-v1.0.7.apk) | 约 3.4 MB | Android 7.0+ |
 
 全部版本见 [Releases](https://github.com/GTR369/i-doudizhu/releases)。APK 已签名，覆盖升级不会丢存档（金币、战绩、奖杯都在本机）。
 
@@ -21,7 +21,7 @@
 
 | 首页 | 牌桌 | 抬牌不挡牌 |
 | --- | --- | --- |
-| ![首页](https://aka.doubaocdn.com/s/5U06VYZXpE) | ![牌桌](https://aka.doubaocdn.com/s/QDAvtwdqCg) | ![抬牌](https://aka.doubaocdn.com/s/aQ8actF15h) |
+| ![首页](https://aka.doubaocdn.com/s/l9wgciSOO2) | ![牌桌](https://aka.doubaocdn.com/s/QDAvtwdqCg) | ![抬牌](https://aka.doubaocdn.com/s/aQ8actF15h) |
 
 | 选对手 | 生涯闯关 | 奖杯赛 |
 | --- | --- | --- |
@@ -65,7 +65,8 @@
 
 ## 版本记录
 
-- **1.0.6** 新应用图标：蓝色毛绒底 + 毛绒质感 DDZ 字母，配红桃、黑桃绒球；去掉首页右上角与底部「设置」重复的齿轮。
+- **1.0.7** 图标按反馈重绘：蓝色毛绒底 + 毛绒质感 DDZ，红桃、黑桃完整露出并留出毛绒边距，方形 / 圆形图标都不裁切。
+- **1.0.6** 新毛绒图标；去掉首页右上角与底部「设置」重复的齿轮。
 - **1.0.5** 抬牌不再挡牌（改按手牌顺序叠压 + 缓动 + 金色选中态）；点击判定跟随新的压牌顺序。
 - **1.0.4** 十级对手；快速对战 / 生涯 / 奖杯三种玩法；设置新增「玩法模式」分组说明；手牌角标自适应宽度。
 - **1.0.3** 修复设置齿轮点不动；顶栏金币与齿轮不再重叠。
