@@ -18,8 +18,8 @@ jobs:
         run: |
           mkdir -p dist
           curl -fsSL --retry 3 --retry-delay 5 \
-            -o "dist/i-doudizhu-v1.0.6.apk" \
-            "https://aka.doubaocdn.com/s/S9u8oct1yB"
+            -o "dist/i-doudizhu-v1.0.7.apk" \
+            "https://aka.doubaocdn.com/s/lHmdR44GTz"
           ls -l dist
           sha256sum dist/*.apk
 
@@ -27,8 +27,8 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          if gh release view v1.0.6 --repo "$GITHUB_REPOSITORY" >/dev/null 2>&1; then
-            gh release upload v1.0.6 "dist/i-doudizhu-v1.0.6.apk" --repo "$GITHUB_REPOSITORY" --clobber
+          if gh release view v1.0.7 --repo "$GITHUB_REPOSITORY" >/dev/null 2>&1; then
+            gh release upload v1.0.7 "dist/i-doudizhu-v1.0.7.apk" --repo "$GITHUB_REPOSITORY" --clobber
           else
-            gh release create v1.0.6 "dist/i-doudizhu-v1.0.6.apk" --repo "$GITHUB_REPOSITORY" --title "i斗地主 v1.0.6" --notes-file RELEASE_NOTES.md
+            gh release create v1.0.7 "dist/i-doudizhu-v1.0.7.apk" --repo "$GITHUB_REPOSITORY" --title "i斗地主 v1.0.7" --notes-file RELEASE_NOTES.md
           fi
