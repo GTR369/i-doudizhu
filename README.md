@@ -5,11 +5,13 @@
 
 **十级 AI 对手**从街口新手一路到传说牌圣，越往上越会记牌、留炸、压你最后一手；另有**快速对战 / 生涯模式 / 奖杯模式**三种玩法。
 
+![图标](https://aka.doubaocdn.com/s/1KhiUAeHp4)
+
 ## 下载
 
 | 版本 | 安装包 | 大小 | 要求 |
 | --- | --- | --- | --- |
-| v1.0.5 | [**i-doudizhu-v1.0.5.apk**](https://github.com/GTR369/i-doudizhu/releases/download/v1.0.5/i-doudizhu-v1.0.5.apk) | 约 3.0 MB | Android 7.0+ |
+| v1.0.6 | [**i-doudizhu-v1.0.6.apk**](https://github.com/GTR369/i-doudizhu/releases/download/v1.0.6/i-doudizhu-v1.0.6.apk) | 约 3.4 MB | Android 7.0+ |
 
 全部版本见 [Releases](https://github.com/GTR369/i-doudizhu/releases)。APK 已签名，覆盖升级不会丢存档（金币、战绩、奖杯都在本机）。
 
@@ -19,15 +21,15 @@
 
 | 首页 | 牌桌 | 抬牌不挡牌 |
 | --- | --- | --- |
-| ![首页](https://aka.doubaocdn.com/s/VlhrLT0E1u) | ![牌桌](https://aka.doubaocdn.com/s/bRPqBH2Hka) | ![抬牌](https://aka.doubaocdn.com/s/MqMt4p6zrF) |
+| ![首页](https://aka.doubaocdn.com/s/5U06VYZXpE) | ![牌桌](https://aka.doubaocdn.com/s/QDAvtwdqCg) | ![抬牌](https://aka.doubaocdn.com/s/aQ8actF15h) |
 
 | 选对手 | 生涯闯关 | 奖杯赛 |
 | --- | --- | --- |
-| ![选对手](https://aka.doubaocdn.com/s/VyokCUSHYZ) | ![生涯](https://aka.doubaocdn.com/s/z4KDRQShaC) | ![奖杯](https://aka.doubaocdn.com/s/DWqzyauE7p) |
+| ![选对手](https://aka.doubaocdn.com/s/Ut8UYPU4JX) | ![生涯](https://aka.doubaocdn.com/s/VDMubc1aef) | ![奖杯](https://aka.doubaocdn.com/s/pn2fQ5V9zP) |
 
 | 设置 | 玩法说明 | 结算 |
 | --- | --- | --- |
-| ![设置](https://aka.doubaocdn.com/s/TCtkPBYsLf) | ![说明](https://aka.doubaocdn.com/s/WSGXB7FrHc) | ![结算](https://aka.doubaocdn.com/s/O3INFKwK5f) |
+| ![设置](https://aka.doubaocdn.com/s/ghNxMS2NQ7) | ![说明](https://aka.doubaocdn.com/s/QB7Z8Vk8nT) | ![结算](https://aka.doubaocdn.com/s/qaPNHqBuV6) |
 
 ## 玩法
 
@@ -39,18 +41,18 @@
 
 **十级对手**
 
-| 等级 | 对手 | 风格 |
-| --- | --- | --- |
-| Lv.1 | 阿棋（街口新手） | 乱出牌，常漏大牌 |
-| Lv.2 | 老陈（棋摊常客） | 会跟牌，算不深 |
-| Lv.3 | 小满（牌桌新秀） | 起手抢地主 |
-| Lv.4 | 阿珍（巷口老板娘） | 手里有牌就硬顶 |
-| Lv.5 | 老周（茶馆熟客） | 稳，偶尔放水 |
-| Lv.6 | 阿豪（工地快手） | 出牌快，爱抢先手 |
-| Lv.7 | 林姐（俱乐部常胜） | 开始记牌 |
-| Lv.8 | 老K（牌局老手） | 会喂队友、会留炸 |
-| Lv.9 | 阿岚（锦标赛四强） | 卡你张数，压你最后一手 |
-| Lv.10 | 棋圣（传说牌圣） | 几乎不出错 |
+| 等级 | 对手 | 称号 | 打法 |
+| --- | --- | --- | --- |
+| Lv.1 | 阿棋 | 街口新手 | 会漏牌，也敢乱叫 |
+| Lv.2 | 小满 | 巷子里的阿妹 | 手顺像样，逆风就乱 |
+| Lv.3 | 老周 | 修车铺老板 | 爱抢地主，出牌偏莽 |
+| Lv.4 | 花姐 | 棋牌室常客 | 算牌型，偶尔放一手 |
+| Lv.5 | 三石 | 跑单的快递员 | 节奏快，敢拆牌抢攻 |
+| Lv.6 | 阿岚 | 电竞少女 | 记牌，也会给队友喂牌 |
+| Lv.7 | 陈九 | 牌坊九爷 | 控牌老练，炸弹留关键 |
+| Lv.8 | 白先生 | 私局常胜 | 算得细，很少白送牌 |
+| Lv.9 | 沈无相 | 隐世高手 | 几乎不犯错，一路压人 |
+| Lv.10 | 棋圣 | 传说牌圣 | 读牌如读心，绝不留手 |
 
 难度只改 AI 的决策（失误率、放水率、记牌、留炸、喂队友、卡张数），不改发牌，也不会偷看你的牌。
 
@@ -63,6 +65,7 @@
 
 ## 版本记录
 
+- **1.0.6** 新应用图标：蓝色毛绒底 + 毛绒质感 DDZ 字母，配红桃、黑桃绒球；去掉首页右上角与底部「设置」重复的齿轮。
 - **1.0.5** 抬牌不再挡牌（改按手牌顺序叠压 + 缓动 + 金色选中态）；点击判定跟随新的压牌顺序。
 - **1.0.4** 十级对手；快速对战 / 生涯 / 奖杯三种玩法；设置新增「玩法模式」分组说明；手牌角标自适应宽度。
 - **1.0.3** 修复设置齿轮点不动；顶栏金币与齿轮不再重叠。
