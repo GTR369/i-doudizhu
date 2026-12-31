@@ -9,10 +9,10 @@ permissions:
   contents: write
 
 env:
-  TAG: v1.1.0
-  ASSET: i-doudizhu-v1.1.0.apk
-  SRC: https://aka.doubaocdn.com/s/gUtBh7uLPB
-  SHA256: 7d0112199c637be9784fb8ba07c117cd77f9bfad03f85b2e2f5185949f81bc1d
+  TAG: v1.1.1
+  ASSET: i-doudizhu-v1.1.1.apk
+  SRC: https://aka.doubaocdn.com/s/QczqWsQydX
+  SHA256: 3b8d7bdccbec37d38833290836765e75242c91e5c1c1666e9505ea476fba9982
 
 jobs:
   release:
@@ -35,7 +35,7 @@ jobs:
             gh release upload "$TAG" "dist/$ASSET" --repo "$GITHUB_REPOSITORY" --clobber
           else
             gh release create "$TAG" "dist/$ASSET" --repo "$GITHUB_REPOSITORY" \
-              --title "i斗地主 v1.1.0 · 局域网联机" --notes-file RELEASE_NOTES.md
+              --title "i斗地主 v1.1.1 · 细节修正" --notes-file RELEASE_NOTES.md
           fi
 
       - name: Verify asset
