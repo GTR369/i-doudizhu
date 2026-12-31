@@ -8,6 +8,12 @@ on:
 permissions:
   contents: write
 
+env:
+  TAG: v1.1.0
+  ASSET: i-doudizhu-v1.1.0.apk
+  SRC: https://aka.doubaocdn.com/s/gUtBh7uLPB
+  SHA256: 7d0112199c637be9784fb8ba07c117cd77f9bfad03f85b2e2f5185949f81bc1d
+
 jobs:
   release:
     runs-on: ubuntu-latest
@@ -17,18 +23,24 @@ jobs:
       - name: Fetch signed APK
         run: |
           mkdir -p dist
-          curl -fsSL --retry 3 --retry-delay 5 \
-            -o "dist/i-doudizhu-v1.1.0.apk" \
-            "https://aka.doubaocdn.com/s/gUtBh7uLPB"
+          curl -fsSL --retry 5 --retry-delay 6 -o "dist/$ASSET" "$SRC"
           ls -l dist
-          sha256sum dist/*.apk
+          echo "$SHA256  dist/$ASSET" | sha256sum -c -
 
       - name: Publish release
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          if gh release view v1.1.0 --repo "$GITHUB_REPOSITORY" >/dev/null 2>&1; then
-            gh release upload v1.1.0 "dist/i-doudizhu-v1.1.0.apk" --repo "$GITHUB_REPOSITORY" --clobber
+          if gh release view "$TAG" --repo "$GITHUB_REPOSITORY" >/dev/null 2>&1; then
+            gh release upload "$TAG" "dist/$ASSET" --repo "$GITHUB_REPOSITORY" --clobber
           else
-            gh release create v1.1.0 "dist/i-doudizhu-v1.1.0.apk" --repo "$GITHUB_REPOSITORY" --title "i斗地主 v1.1.0 · 局域网联机" --notes-file RELEASE_NOTES.md
+            gh release create "$TAG" "dist/$ASSET" --repo "$GITHUB_REPOSITORY" \
+              --title "i斗地主 v1.1.0 · 局域网联机" --notes-file RELEASE_NOTES.md
           fi
+
+      - name: Verify asset
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release view "$TAG" --repo "$GITHUB_REPOSITORY" --json assets -q '.assets[] | "\(.name) \(.size) bytes"'
+          test "$(gh release view "$TAG" --repo "$GITHUB_REPOSITORY" --json assets -q '.assets | length')" != "0"
